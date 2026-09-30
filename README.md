@@ -2,6 +2,10 @@
 
 > AI-powered UK price comparison platform with semantic product search — findbetterdeals.co.uk
 
+## About this repository
+
+This is a portfolio showcase for a commercial product. The application source is private. The documentation describes the product, architecture and my engineering contribution.
+
 ## Overview
 
 A production price comparison and affiliate platform featuring semantic search, AI-generated product descriptions, and integrations with major UK affiliate networks. Built solo using AI-assisted development.
@@ -45,9 +49,13 @@ PostgreSQL ← Celery Workers (Redis)
   (search)     (enrichment)
 ```
 
+## Engineering ownership
+
+I owned requirements, application design, implementation, deployment and ongoing maintenance. AI tools supported development; I remained responsible for reviewing changes, testing behaviour and operating the product.
+
 ## Status
 
-🟢 **Live** — [findbetterdeals.co.uk](https://findbetterdeals.co.uk) · 2,700+ products indexed
+🟢 **Live** — [findbetterdeals.co.uk](https://findbetterdeals.co.uk) · product enrichment and search workflows built for 2,700+ products
 
 ---
 *Built by Ahmet Baktiaya · BKTY LTD · [bktyconsultancy.co.uk](https://bktyconsultancy.co.uk)*
